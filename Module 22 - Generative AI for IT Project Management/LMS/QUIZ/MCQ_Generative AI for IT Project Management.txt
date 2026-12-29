@@ -1,0 +1,89 @@
+1. Which of the following best explains why Generative AI is valuable in IT project management?
+A: It eliminates the need for human project managers.
+B: It automates every decision in a project.
+C: It reduces manual documentation and improves efficiency
+D: It guarantees projects finish under budget.
+E: NULL
+Correct: C
+Explanation: GenAI supports managers by automating repetitive tasks, not replacing them.
+
+2. A global IT team struggles with drafting consistent meeting minutes. Which GenAI use case best addresses this?
+A: Automated project closure reports.
+B: AI-generated meeting summaries.
+C: Predictive scheduling.
+D: Risk register creation.
+E: NULL
+Correct: B
+Explanation: GenAI can generate clear and consistent meeting summaries quickly.
+
+3. Choose the correct statement about Generative AI in project planning.
+A: It can generate Work Breakdown Structures.
+B: It eliminates the need for stakeholder approval.
+C: It guarantees accurate budgets.
+D: It replaces project scheduling tools entirely.
+E: NULL
+Correct: A
+Explanation: GenAI can assist in WBS creation, but approval and budget accuracy remain human-driven.
+
+4. A Chief Information Officer wants to ensure AI adoption aligns with corporate compliance. Which area should the project team prioritize?
+A: Governance and ethics
+B: Sprint velocity
+C: Automation of design documents
+D: Vendor negotiations
+E: NULL
+Correct: A
+Explanation: Governance ensures AI use aligns with compliance, security, and ethical standards.
+
+5. Which project management methodology can be enhanced by AI for sprint planning and backlog grooming?
+A: Waterfall
+B: Scrum
+C: PRINCE2
+D: Critical Path Method
+E: NULL
+Correct: B
+Explanation: Scrum’s iterative nature benefits from AI-assisted sprint planning.
+
+6. Choose the correct statement about AI in project monitoring.
+A: AI provides predictive insights on risks and delays.
+B: AI guarantees deadlines are always met.
+C: AI replaces human performance reviews.
+D: AI eliminates the need for KPIs.
+E: NULL
+Correct: A
+Explanation: AI can forecast delays and provide predictive risk analysis.
+
+7. A project team uses GenAI to generate a closure report after a system migration. Which project lifecycle phase is this?
+A: Initiation
+B: Planning
+C: Execution
+D: Closing
+E: NULL
+Correct: D
+Explanation: Closure reports are part of the project closing phase.
+
+8. Which of these statements is incorrect about AI limitations in project management?
+A: GenAI outputs depend on training data quality.
+B: AI may generate inaccurate or hallucinated content.
+C: AI can explain every decision clearly to users.
+D: Integration challenges may arise with legacy tools.
+E: NULL
+Correct: C
+Explanation: AI decisions are often opaque; explainability is a limitation.
+
+9. Which of these statements is correct about GenAI’s role in execution phase?
+A: It drafts meeting summaries and status reports.
+B: It defines the project charter.
+C: It allocates budgets.
+D: It closes vendor contracts.
+E: NULL
+Correct: A
+Explanation: GenAI supports execution with summaries and tailored reporting.
+
+10. A company uses GenAI to detect workload imbalances among developers. Which project management benefit is being demonstrated?
+A: Collaboration
+B: Resource optimization
+C: Documentation automation
+D: Closure reporting
+E: NULL
+Correct: B
+Explanation: AI helps optimize resource allocation across teams.

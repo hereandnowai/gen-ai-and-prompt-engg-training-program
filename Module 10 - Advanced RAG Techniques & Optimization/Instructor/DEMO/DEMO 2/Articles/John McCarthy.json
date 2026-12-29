@@ -1,0 +1,16 @@
+{
+  "name": "John McCarthy",
+  "title": "The Father of Artificial Intelligence",
+  "keyContributions": [
+    "Coined the term 'Artificial Intelligence' in 1955",
+    "Developed the LISP programming language",
+    "Pioneered concepts of time-sharing and utility computing",
+    "Co-organized the Dartmouth Conference in 1956",
+    "Made foundational contributions to logic and reasoning in AI"
+  ],
+  "associatedInstitutions": [
+    "Stanford University",
+    "Massachusetts Institute of Technology (MIT)",
+    "Dartmouth College"
+  ]
+}

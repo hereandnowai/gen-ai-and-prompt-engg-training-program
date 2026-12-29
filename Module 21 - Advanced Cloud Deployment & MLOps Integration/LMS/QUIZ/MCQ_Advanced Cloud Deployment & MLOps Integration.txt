@@ -1,0 +1,90 @@
+1. Choose the feature that is NOT a characteristic of scalable GenAI solutions.
+A: Elastic scaling.
+B: High availability.
+C: Static resource allocation.
+D: Fault tolerance.
+E: NULL
+Correct: C
+Explanation: Scalability requires dynamic, not static, resource allocation.
+
+2. A company wants to deploy a chatbot that processes 10,000 events per second. Which cloud feature is most critical?
+A: Auto-scaling and elasticity.
+B: Manual VM provisioning.
+C: Offline-only deployment.
+D: Lack of monitoring tools.
+E: NULL
+Correct: A
+Explanation: High workloads require auto-scaling and elasticity in the cloud.
+
+3. Which best describes the role of optimization workflows in cloud GenAI?
+A: Balance performance with budget to maximize value.
+B: Eliminate monitoring needs.
+C: Avoid resource scaling.
+D: Guarantee unlimited free compute.
+E: NULL
+Correct: A
+Explanation: Optimization workflows ensure resources are cost-effective while maintaining performance.
+
+4. Select the incorrect statement about Cloud MLOps.
+A: It manages the lifecycle of ML models on cloud.
+B: It excludes monitoring and retraining.
+C: It uses automation for deployments.
+D: It can integrate with CI/CD.
+E: NULL
+Correct: B
+Explanation: Cloud MLOps explicitly includes monitoring and retraining.
+
+5. Scenario: A PM wants to ensure every user action in a GenAI system is tracked for compliance. Which feature is required?
+A: Load balancing.
+B: Encryption only.
+C: Logging and auditing.
+D: Auto-scaling.
+E: NULL
+Correct: C
+Explanation: Logging and auditing ensure accountability and compliance.
+
+6. Which is NOT part of a robust security and governance framework?
+A: Encryption.
+B: Logging and auditing.
+C: Firewalls and access control.
+D: Ignoring compliance standards.
+E: NULL
+Correct: D
+Explanation: Compliance is essential, not optional.
+
+7. Which of these is NOT a benefit of optimization and cost management in cloud GenAI deployments?
+A: Achieving balance between cost and performance.
+B: Maximizing value per resource spent.
+C: Reducing wasteful resource usage.
+D: Guaranteeing zero cloud expenses.
+E: NULL
+Correct: D
+Explanation: Optimization reduces costs but cannot eliminate them entirely.
+
+8. A startup builds AI agents for scientific research experiments using a cloud service. Which service is best aligned?
+A: Google Cloud Run.
+B: AWS EC2.
+C: On-prem data center.
+D: Excel macros.
+E: NULL
+Correct: A
+Explanation: Cloud Run is designed for containerized, serverless workloads.
+
+9. Which cloud-native service is best suited for serverless, event-driven GenAI workloads?
+A: AWS Lambda.
+B: Google Docs.
+C: On-prem Hadoop clusters.
+D: Local Jupyter Notebook.
+E: NULL
+Correct: A
+Explanation: AWS Lambda runs event-driven workloads without servers.
+
+10. Choose the correct statement about security in Cloud GenAI.
+A: Security defines “what and why,” governance defines “how.”
+B: Security protects technology, governance defines rules and purpose.
+C: Governance only applies in non-cloud environments.
+D: Security eliminates the need for governance.
+E: NULL
+Correct: B
+Explanation: Security covers the technology layer, governance covers rules/policies.
+

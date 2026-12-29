@@ -1,0 +1,90 @@
+1. LangGraph enables stateful multi-agent workflows using a graph-based execution model.
+A: True
+B: False
+C: Only for single-agent systems
+D: Depends on orchestration layer
+E: Null
+Correct Response: A
+Explanation: LangGraph models agents and tools as nodes and uses edges for communication, enabling stateful, collaborative workflows.
+
+2. Which of the following is not a feature of AutoGen?
+A: Multi-agent conversations
+B: Human proxy agents
+C: Stateless execution
+D: Tool & API integration
+E: Null
+Correct Response: C
+Explanation: AutoGen supports stateful execution with memory and context tracking.
+
+3. LangGraph agents are represented as nodes in a computational graph.
+A: True
+B: False
+C: Only in AutoGen
+D: Only for LLM agents
+E: Null
+Correct Response: A
+Explanation: LangGraph uses nodes to represent agents, tools, and decision points.
+
+4. What is the role of the Checkpointer in LangGraph?
+A: Encrypts messages
+B: Saves and resumes graph state
+C: Manages API credentials
+D: Handles agent roles
+E: Null
+Correct Response: B
+Explanation: The Checkpointer enables persistence by saving the graph state at each step.
+
+5. AutoGen supports conversation-centric design for agent interaction.
+A: Only for LLM agents
+B: False
+C: True
+D: Only in LangGraph
+E: Null
+Correct Response: C
+Explanation: AutoGen agents interact through structured dialogues in a conversation loop.
+
+6. Which of the following correctly describes LangGraph’s orchestration model?
+A: Linear and static
+B: API-centric and synchronous
+C: Stateless and reactive
+D: Graph-based and event-driven
+E: Null
+Correct Response: D
+Explanation: LangGraph supports graph-based orchestration with branching and parallel workflows.
+
+
+7. What does the GroupChatManager in AutoGen do?
+A: Manages API keys
+B: Handles multi-agent dialogue orchestration
+C: Stores persistent memory
+D: Encrypts agent messages
+E: Null
+Correct Response: B
+Explanation: GroupChatManager orchestrates structured conversations among multiple agents.
+
+8. Which of the following is not a coordination strategy in multi-agent systems?
+A: Centralized
+B: Decentralized
+C: Hybrid
+D: Isolated
+E: Null
+Correct Response: D
+Explanation: Isolated is not a recognized coordination strategy; the main ones are centralized, decentralized, and hybrid.
+
+9. What is the primary purpose of the State object in LangGraph?
+A: To manage execution context
+B: To store agent roles
+C: To encrypt messages
+D: To define conversation flow
+E: Null
+Correct Response: A
+Explanation: The State object holds the current context of the workflow and is shared across nodes.
+
+10. What is the role of the Credentials Manager in n8n?
+A: Stores API keys securely
+B: Manages agent roles
+C: Tracks conversation state
+D: Handles message routing
+E: Null
+Correct Response: A
+Explanation: The Credentials Manager securely stores API keys and tokens for workflow execution.

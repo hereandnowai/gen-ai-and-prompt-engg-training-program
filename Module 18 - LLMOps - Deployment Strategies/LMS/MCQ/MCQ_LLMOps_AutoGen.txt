@@ -1,0 +1,89 @@
+1. Which of the following is a primary reason LLMOps is necessary in production environments?
+A: LLMs are easy to deploy and require minimal monitoring.
+B: LLMs generate consistent outputs across all use cases.
+C: LLMs are prone to hallucinations and require governance.
+D: LLMs only work with structured data.
+E: LLMs do not need retraining once deployed.
+Correct: C
+Explanation: LLMOps manages hallucinations, compliance, and performance drift.
+
+2. Choose the option that cannot be considered a benefit of using CI/CD in LLMOps.
+A: Faster release cycles
+B: Automated testing and deployment
+C: Continuous integration of code changes
+D: Manual rollback of models
+E: Improved reliability
+Correct: D
+Explanation: CI/CD aims to automate rollback, not rely on manual steps.
+
+3. A healthcare provider wants to use an LLM to assist doctors with documentation. What LLMOps principle ensures the system remains compliant with HIPAA and ethical standards?
+A: Auto-scaling 
+B: Monitoring 
+C: Governance 
+D: Versioning 
+E: Prompt engineering
+Correct: C
+Explanation: Governance covers privacy, security, and regulatory compliance.
+
+4. Monitoring in LLMOps:
+A: is only required during model training.
+B: helps detect hallucinations and performance issues.
+C: replaces the need for human feedback.
+D: is optional for production models.
+E: only tracks latency.
+Correct: B
+Explanation: Monitoring surfaces hallucinations, drift, quality, and latency.
+
+5. Choose the correct option with regards to LLMOps among the following statements.
+A: It includes tools for deployment, monitoring, and feedback loops
+B: It focuses only on model training.
+C: It eliminates the need for human feedback.
+D: It is only applicable to small-scale ML models.
+E: It replaces DevOps entirely.
+Correct: A
+Explanation: LLMOps spans the full lifecycle with human-in-the-loop.
+
+6. Which statement about containerization in LLMOps is correct?
+A: It bundles dependencies for consistent deployment.
+B: It prevents hallucinations in model outputs.
+C: It replaces the need for orchestration tools.
+D: It is only used for training models.
+E: It eliminates the need for versioning.
+Correct: A
+Explanation: Containers ensure consistency across environments.
+
+7. Your LLM-powered chatbot is receiving thousands of queries per minute, causing latency spikes. What optimization technique should you prioritize?
+A: Model compression 
+B: Scheduled retraining 
+C: Prompt engineering 
+'D: Manual scaling 
+E: Caching responses
+Correct: E
+Explanation: Caching reuses frequent responses to cut latency.
+
+8. Which scaling strategy involves adding more instances of the LLM application to handle increased traffic?
+A: Vertical scaling 
+B: Token scaling 
+C: Prompt scaling 
+D: Horizontal scaling 
+E: Model compression
+Correct: D
+Explanation: Horizontal scaling distributes load across more pods/instances.
+
+9. Blue/Green deployment allows traffic to be split between two model versions for performance comparison.
+A: True 
+B: False
+C: NULL 
+D: NULL 
+E: NULL
+Correct: B
+Explanation: Splitting traffic is A/B testing; Blue/Green switches traffic over.
+
+10. What best describes the role of a model registry in LLMOps?
+A: It encrypts model outputs.
+B: It stores training datasets.
+C: It generates prompts for LLMs.
+D: It monitors latency and throughput.
+E: It tracks and versions models across deployments.
+Correct: E
+Explanation: A registry manages versions and metadata across environments.

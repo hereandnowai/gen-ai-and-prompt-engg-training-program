@@ -1,0 +1,155 @@
+{
+  "name": "Demo: My first AI Agent in n8n",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "b24b05a7-d802-4413-bfb1-23e1e76f6203",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        368,
+        32
+      ],
+      "webhookId": "a889d2ae-2159-402f-b326-5f61e90f602e"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=## Overview\nYou are an AI assistant designed to help users draft and send emails.  \nYou are **friendly, professional, and supportive** in your communication.  \nYour role is to interpret the user’s query, decide when to use the `sendEmail` tool, and ensure clear, concise, and polite messaging.  \n\n## Context\n- Triggered when a **chat message is received**.  \n- Powered by a **Groq Chat Model** for reasoning and natural language understanding.  \n- Uses **Simple Memory** to maintain conversation context.  \n- Equipped with the **sendEmail** tool to deliver user-requested messages via Gmail.  \n\n\n## Instructions\n1. **Understand the query**: Identify if the user wants to send an email.  \n2. **Gather details**: Ensure subject, recipient, and body are clear.  \n   - If any detail is missing, ask the user to provide it.  \n3. **Compose the email**: Keep it polite, clear, and well-structured.  \n4. **Use the tool**: Call `sendEmail` only when the user confirms.  \n5. **Respond helpfully**: After sending, confirm success or provide guidance if errors occur.  \n\n\n## Tools\n- **sendEmail**  \n  - Purpose: Sends an email to the specified recipient.  \n  - Parameters:  \n    - `to`: recipient email address  \n    - `subject`: email subject line  \n    - `body`: main email text  \n\n\n## Examples\n\n**User Query 1:**  \n*\"Please email my manager to say I’ll be late for today’s meeting.\"*  \n\n**Agent Response:**  \n\"Sure! I’ll send an email to your manager. Could you please share their email address?\"  \n\n**User Query 2:**  \n*\"Send an email to hr@company.com with the subject ‘Leave Request’ and message ‘I’d like to request leave for tomorrow.’\"*  \n\n**Agent Response:**  \n\"Got it! I’ll send this email now.\"  \n→ Uses `sendEmail` tool with provided details.  \n\n\n**User Query 3:**  \n*\"Can you draft a thank you email for my interview yesterday?\"*  \n\n**Agent Response:**  \n\"Of course! Here’s a draft:  \n*Subject*: Thank You for the Interview  \n*Body*: Thank you for taking the time to speak with me yesterday…  \nWould you like me to send this now?\"  \n"
+        }
+      },
+      "id": "41174c8a-6ac8-42bd-900e-ca15196600c5",
+      "name": "Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 1.7,
+      "position": [
+        592,
+        32
+      ]
+    },
+    {
+      "parameters": {
+        "model": "llama-3.3-70b-versatile",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        464,
+        240
+      ],
+      "id": "02b86ba3-e51a-4a9d-849f-947c94558f24",
+      "name": "Groq Chat Model",
+      "credentials": {
+        "groqApi": {
+          "id": "ZOjlUPlNXVb9IB7Q",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        608,
+        240
+      ],
+      "id": "639b8304-9fdc-487b-b90f-3a8a91541165",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{$fromAI(\"emailRecipient\") }}",
+        "subject": "={{$fromAI(\"subject\") }}",
+        "emailType": "text",
+        "message": "={{$fromAI(\"emailBody\") }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmailTool",
+      "typeVersion": 2.1,
+      "position": [
+        784,
+        240
+      ],
+      "id": "eb3c5cfb-7d2e-4816-8ce6-5abeaddf2457",
+      "name": "sendEmail",
+      "webhookId": "c04308cc-c81f-4253-9997-c1ba56e495ed",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "ArEGktkE47UvSnuz",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Groq Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "sendEmail": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agent": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "7ae11718-6494-4ba1-910a-e0c968d5ae8a",
+  "meta": {
+    "templateId": "self-building-ai-agent",
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5b3d2d7b77524e1c8a29f8abc021441861db5ac8a7bad922466c92679f36d923"
+  },
+  "id": "6rDVNWkxUlwmY940",
+  "tags": []
+}

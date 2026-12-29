@@ -1,0 +1,11 @@
+customer_id,customer_name,region,industry,segment,email
+5001,"Villa, Stewart and Davis",North,Finance,Enterprise,danielpalmer@alvarado-robinson.com
+5002,Hamilton-Thomas,East,Healthcare,SMB,patrickmaddox@soto.org
+5003,"Woods, Anderson and Martin",South,Education,SMB,hallanthony@mejia.com
+5004,Rogers LLC,Central,Finance,Enterprise,brewereric@gmail.com
+5005,Adams-Kim,West,Finance,SMB,jacoblopez@yahoo.com
+5006,Baldwin Ltd,North,Healthcare,SMB,diana12@gmail.com
+5007,"Banks, Stewart and Peters",Central,Manufacturing,SMB,gmarshall@palmer.biz
+5008,"Mueller, Medina and Jones",Central,Healthcare,Enterprise,rickeystanley@hotmail.com
+5009,Garrett-Norris,Central,Tech,SMB,laura43@hotmail.com
+5010,Ross-Williams,West,Manufacturing,Mid-Market,lbright@simmons.org

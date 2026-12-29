@@ -1,0 +1,11 @@
+,order_id,order_date,customer_id,rep_id,channel,order_status,region
+0,70000,2025-03-01,5027,200,Online,Completed,East
+1,70001,2025-03-01,5051,213,Online,Completed,North
+2,70002,2025-03-01,5025,206,Online,Completed,East
+3,70003,2025-03-01,5006,213,Online,Completed,North
+4,70004,2025-03-01,5085,209,Retail,Completed,North
+5,70005,2025-03-01,5024,200,Wholesale,Completed,East
+6,70006,2025-03-01,5010,216,Online,Completed,West
+7,70007,2025-03-01,5020,206,Retail,Completed,East
+8,70008,2025-03-01,5092,216,Online,Completed,West
+9,70009,2025-03-01,5046,203,Online,Completed,South

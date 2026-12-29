@@ -1,0 +1,27 @@
+.env
+**/Feedback/
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+venv*/
+.venv*/
+.terraform/
+.turbo/
+.next/
+.cache/
+/dist/
+/build/
+.DS_Store
+*.log
+/Module 20-Generative AI on AWS_ Building Intelligent Applications with Amazon Q and Bedrock/DEMO/gpt2_model.tar
+/Module 3-Prompt Engineering Fundamentals & Best Practices/Instructor Reference/Amazon-Products.csv
+/Module 13 - Agentic AI - Principles and Design Patterns/Instructor/DEMO/DEMO 2/setup.zip
+/Module 5 - Embeddings and Vector Databases/Instructor/Datasets/Amazon-Products.csv
+/Module 5 - Embeddings and Vector Databases/Instructor/Hands-on/demo2_vectorSearch/Amazon-Products.csv

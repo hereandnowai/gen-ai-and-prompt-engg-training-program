@@ -1,0 +1,89 @@
+1. Which statement correctly describes Agentic AI?
+A: Generates content based on prompts
+B: Executes single-step tasks only
+C: Autonomously perceives, reasons, plans, and acts
+D: Requires constant human supervision
+E: Null
+Correct Response: C
+Explanation: Agentic AI systems operate independently to achieve goals using perception, reasoning, planning, and action.
+
+2. What is the primary function of the Cognitive Module?
+A: Execute physical actions
+B: Apply reasoning and make decisions
+C: Store external tools
+D: Encrypt communications
+E: Null
+Correct Response: B
+Explanation: The Cognitive Module processes data and applies reasoning techniques to make informed decisions.
+
+3. Which of the following cannot be considered part of the SPA cycle?
+A: Sense
+B: Plan
+C: Reflect
+D: Act
+E: Null
+Correct Response: C
+Explanation: The SPA cycle includes Sense, Plan, and Act; reflection is part of a separate design pattern.
+
+4. Which of the following correctly describes the Tool Use Pattern?
+A: Agent ignores external APIs
+B: Agent uses internal memory only
+C: Agent calls external tools to complete tasks
+D: Agent reflects on past actions
+E: Null
+Correct Response: C
+Explanation: The Tool Use Pattern enables agents to interact with APIs and external systems.
+
+5. Which of the following is NOT a feature of Vertical Multi-Agent Architecture?
+A: Peer-to-peer collaboration
+B: Leader agent manages subtasks
+C: Centralized control
+D: Hierarchical structure
+E: Null
+Correct Response: A
+Explanation: Peer-to-peer collaboration is a feature of horizontal architecture, not vertical.
+
+6. Which module enables agents to improve through experience and feedback?
+A: Action Module
+B: Learning Module
+C: Security Module
+D: Reasoning Module
+E: Null
+Correct Response: B
+Explanation: The Learning Module interprets outcomes and adapts future actions accordingly.
+
+7. Which pattern involves reasoning and acting in a continuous loop?
+A: ReAct
+B: ReWoo
+C: Planning
+D: Reflection
+E: Null
+Correct Response: A
+Explanation: ReAct alternates reasoning and action for dynamic problem-solving.
+
+8. Which of the following is NOT a feature of Horizontal Multi-Agent Architecture?
+A: Parallel processing
+B: Specialized agents
+C: Centralized decision-making
+D: Decentralized collaboration
+E: Null
+Correct Response: C
+Explanation: Horizontal architecture uses decentralized decision-making.
+
+9. Which statement correctly describes the ReWoo Pattern?
+A: Agent acts without planning
+B: Agent uses feedback after each step
+C: Agent plans tool calls upfront and integrates results later
+D: Agent ignores internal state
+E: Null
+Correct Response: C
+Explanation: ReWoo involves reasoning without immediate observation and post-action integration.
+
+10. Which statement correctly describes the Planning Pattern?
+A: Agent executes without planning
+B: Agent breaks down goals into subtasks
+C: Agent ignores feedback
+D: Agent uses random actions
+E: Null
+Correct Response: B
+Explanation: The Planning Pattern involves sequencing tasks to achieve complex goals.

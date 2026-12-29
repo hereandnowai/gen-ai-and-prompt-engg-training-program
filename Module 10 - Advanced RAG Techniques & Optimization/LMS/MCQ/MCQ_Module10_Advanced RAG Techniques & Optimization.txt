@@ -1,0 +1,90 @@
+1. Which statement given below, correctly describes Fusion Retrieval?
+A: Directs query to one index
+B: Combines results from multiple indices
+C: Uses keyword-based search only
+D: Retrieves only structured data
+E: Null
+Correct Response: B
+Explanation: Fusion Retrieval queries multiple indices and merges results to answer complex queries.
+
+2. Which of the options cannot be considered a valid chunking strategy in RAG?
+A: Semantic
+B: Recursive
+C: Metadata-aware
+D: Random
+E: Null
+Correct Response: D
+Explanation: Random chunking is not used; chunking should preserve semantic coherence and context.
+
+3. What is a prominent benefit of using multiple indexes in RAG?
+A: Slower query processing
+B: Reduced relevance
+C: Flexible handling of diverse datasets
+D: Increased hallucinations
+E: Null
+Correct Response: C
+Explanation: Multiple indexes enable domain-specific retrieval and improve relevance across data types.
+
+4. Which of the following is not a valid index update strategy?
+A: Incremental Updates
+B: Streaming Updates
+C: Shadow Indexing
+D: Static Refresh
+E: Null
+Correct Response: D
+Explanation: Static Refresh is not a standard strategy; others support dynamic and real-time updates.
+
+5. Which of the following correctly describes Graph RAG?
+A: Uses flat text documents
+B: Uses keyword-based retrieval only
+C: Converts text into a knowledge graph
+D: Cannot be integrated with LangChain
+E: Null
+Correct Response: C
+Explanation: Graph RAG structures data as nodes and edges for contextual and relational retrieval.
+
+6. Among the options given, which cannot be regarded as not a pitfall in RAG systems?
+A: Bias in embeddings
+B: Noisy retrieved chunks
+C: Transparent output
+D: Multi-step latency
+E: Null
+Correct Response: C
+Explanation: Transparent output is a best practice, not a pitfall.
+
+7. Which of the following is a best practice in RAG development?
+A: Ignoring feedback loops
+B: Using static architectures
+C: Employing modular and scalable pipelines
+D: Avoiding version control
+E: Null
+Correct Response: C
+Explanation: Modular architectures improve scalability and maintainability in RAG systems.
+
+8. Which framework uses LLMs to evaluate RAG outputs for faithfulness and relevancy?
+A: DeepEval
+B: LangChain
+C: RAGAS
+D: Neo4j
+E: Null
+Correct Response: C
+Explanation: RAGAS uses LLMs to assess output quality based on multiple metrics.
+
+9. Chhose the appropriate Option for the given statement:
+Step-back prompting helps retrieve broader context by generating higher-level questions.
+A: True
+B: False
+C: Null
+D: Null
+E: Null
+Correct Response: A
+Explanation: Step-back prompting expands the query scope to improve foundational context retrieval.
+
+10. Which strategy preserves boundary context by overlapping text between chunks?
+A: Fixed-size
+B: Overlap
+C: Metadata-aware
+D: Parent-child
+E: Null
+Correct Response: B
+Explanation: Overlap strategy ensures continuity across chunk boundaries for better context retention.

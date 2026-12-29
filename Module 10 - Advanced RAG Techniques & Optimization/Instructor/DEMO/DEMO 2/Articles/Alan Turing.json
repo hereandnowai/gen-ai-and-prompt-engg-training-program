@@ -1,0 +1,18 @@
+{
+  "name": "Alan Turing",
+  "title": "Pioneer of theoretical computer science and AI",
+  "keyContributions": [
+    "Proposed the Turing Machine, a foundational model of computation",
+    "Developed the Turing Test to assess a machine's ability to exhibit intelligent behavior indistinguishable from a human's",
+    "Crucial role in breaking the Enigma code during World War II at Bletchley Park",
+    "Foundational work on early computing"
+  ],
+  "legacy": [
+    "The Turing Award, often called the 'Nobel Prize of Computing'",
+    "The Turing Institute"
+  ],
+  "associatedInstitutions": [
+    "University of Cambridge",
+    "Bletchley Park"
+  ]
+}
