@@ -17,6 +17,15 @@ The course uses Python notebooks and module-specific tools and frameworks. Consu
 
 Choose a module and follow its local instructions. For notebook-based exercises, open the relevant notebook in Jupyter. Some modules require separately configured services or API credentials; keep credentials in local environment files.
 
+## Files not included
+
+Some labs refer to large or internal files that are not part of this repository:
+
+- `Amazon-Products.csv` (Modules 3 and 5): a third-party product dataset.
+- `gpt2_model.tar` (Module 20): a packaged GPT-2 model.
+- `setup.zip` (Module 13, Demo 2): a prebuilt Python environment.
+- `Feedback/` folders: internal course review notes.
+
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
